@@ -1,0 +1,8 @@
+userdata/
+cache/
+data/
+logs/
+*.log
+*.dmp
+source/target/
+source/victory.toml
